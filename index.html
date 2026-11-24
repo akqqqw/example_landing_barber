@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLADE — Барбершоп</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">BLADE</a>
+            <nav class="nav">
+                <a href="#about" class="nav__link">О нас</a>
+                <a href="#services" class="nav__link">Услуги</a>
+                <a href="#prices" class="nav__link">Цены</a>
+                <a href="#masters" class="nav__link">Мастера</a>
+                <a href="#contacts" class="nav__link">Контакты</a>
+            </nav>
+            <a href="#booking" class="btn btn--small">Записаться</a>
+            <button class="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <h1 class="hero__title">Мужские стрижки<br>и опасное бритьё</h1>
+                <p class="hero__text">В центре Москвы. Ежедневно с 10:00 до 22:00.</p>
+                <div class="hero__actions">
+                    <a href="#booking" class="btn">Записаться онлайн</a>
+                    <a href="#services" class="btn btn--outline">Наши услуги</a>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__card">
+                    <p>Премиальный сервис</p>
+                </div>
+                <div class="hero__card hero__card--dark">
+                    <p>Опытные мастера</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__info">
+                    <h2 class="section__title">О нас</h2>
+                    <p class="about__text">BLADE — барбершоп в Москве. Классическое бритьё и современные мужские стрижки.</p>
+                    <p class="about__text">Подбираем стрижку под форму лица и даём рекомендации по уходу за волосами и бородой.</p>
+                    <div class="about__stats">
+                        <div class="stat">
+                            <span class="stat__num">8+</span>
+                            <span class="stat__text">лет опыта</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__num">15K</span>
+                            <span class="stat__text">стрижек</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__num">6</span>
+                            <span class="stat__text">мастеров</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__visual">
+                    <div class="about__image"></div>
+                    <div class="about__badge">
+                        <span>★</span>
+                        <p>Топ-3 барбершоп города</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section__title section__title--center">Услуги</h2>
+            <div class="services__grid">
+                <div class="service-card">
+                    <h3 class="service-card__title">Мужская стрижка</h3>
+                    <p class="service-card__text">Классические и современные техники с учётом формы лица и типа волос.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Бритьё опасной бритвой</h3>
+                    <p class="service-card__text">Традиционное горячее бритьё качественными средствами.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Уход за бородой</h3>
+                    <p class="service-card__text">Моделирование, окантовка и уходовые процедуры.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Детская стрижка</h3>
+                    <p class="service-card__text">Стрижки для мальчиков от 3 лет.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Комплексный уход</h3>
+                    <p class="service-card__text">Маски, пилинг кожи головы и SPA для волос.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Камуфляж седины</h3>
+                    <p class="service-card__text">Естественное тонирование волос и бороды без агрессивной химии.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prices" id="prices">
+        <div class="container">
+            <div class="prices__header">
+                <div>
+                    <h2 class="section__title">Цены</h2>
+                </div>
+                <a href="#booking" class="btn">Записаться</a>
+            </div>
+            <div class="prices__grid">
+                <div class="price-card">
+                    <div class="price-card__row">
+                        <span>Мужская стрижка</span>
+                        <span class="price-card__line"></span>
+                        <strong>1 500 ₽</strong>
+                    </div>
+                    <div class="price-card__row">
+                        <span>Стрижка + борода</span>
+                        <span class="price-card__line"></span>
+                        <strong>2 200 ₽</strong>
+                    </div>
+                    <div class="price-card__row">
+                        <span>Бритьё головы</span>
+                        <span class="price-card__line"></span>
+                        <strong>1 200 ₽</strong>
+                    </div>
+                    <div class="price-card__row">
+                        <span>Уход за бородой</span>
+                        <span class="price-card__line"></span>
+                        <strong>900 ₽</strong>
+                    </div>
+                </div>
+                <div class="price-card">
+                    <div class="price-card__row">
+                        <span>Детская стрижка</span>
+                        <span class="price-card__line"></span>
+                        <strong>1 000 ₽</strong>
+                    </div>
+                    <div class="price-card__row">
+                        <span>Камуфляж седины</span>
+                        <span class="price-card__line"></span>
+                        <strong>1 800 ₽</strong>
+                    </div>
+                    <div class="price-card__row">
+                        <span>Комплекс «Джентльмен»</span>
+                        <span class="price-card__line"></span>
+                        <strong>3 500 ₽</strong>
+                    </div>
+                    <div class="price-card__row">
+                        <span>SPA-уход за волосами</span>
+                        <span class="price-card__line"></span>
+                        <strong>2 000 ₽</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="masters" id="masters">
+        <div class="container">
+            <h2 class="section__title section__title--center">Мастера</h2>
+            <div class="masters__grid">
+                <div class="master-card">
+                    <div class="master-card__photo"></div>
+                    <h3 class="master-card__name">Артём Козлов</h3>
+                    <p class="master-card__role">Основатель / Top-barber</p>
+                    <p class="master-card__exp">10 лет опыта</p>
+                </div>
+                <div class="master-card">
+                    <div class="master-card__photo"></div>
+                    <h3 class="master-card__name">Дмитрий Волков</h3>
+                    <p class="master-card__role">Барбер / Бритьё</p>
+                    <p class="master-card__exp">7 лет опыта</p>
+                </div>
+                <div class="master-card">
+                    <div class="master-card__photo"></div>
+                    <h3 class="master-card__name">Максим Орлов</h3>
+                    <p class="master-card__role">Барбер / Стрижки</p>
+                    <p class="master-card__exp">5 лет опыта</p>
+                </div>
+                <div class="master-card">
+                    <div class="master-card__photo"></div>
+                    <h3 class="master-card__name">Игорь Соколов</h3>
+                    <p class="master-card__role">Барбер / Бороды</p>
+                    <p class="master-card__exp">6 лет опыта</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section__title section__title--center">Работы</h2>
+        </div>
+        <div class="gallery__grid">
+            <div class="gallery__item"><img src="images/pt1.jpg" alt="Мужская стрижка с текстурой"></div>
+            <div class="gallery__item"><img src="images/pt2.jpg" alt="Классическая мужская стрижка"></div>
+            <div class="gallery__item"><img src="images/pt3.jpg" alt="Пример стрижки"></div>
+            <div class="gallery__item"><img src="images/pt4.jpg" alt="Мужская стрижка с укладкой"></div>
+            <div class="gallery__item"><img src="images/pt5.jpg" alt="Пример стрижки"></div>
+            <div class="gallery__item"><img src="images/pt6.jpg" alt="Пример стрижки"></div>
+        </div>
+    </section>
+
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="booking__grid">
+                <div class="booking__info">
+                    <h2 class="section__title">Запись<br><span>на стрижку</span></h2>
+                    <p class="booking__text">Выбери удобное время. Подтвердим запись за 15 минут.</p>
+                    <div class="booking__contacts">
+                        <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                        <span>Москва, ул. Барберская, 12</span>
+                        <span>Ежедневно 10:00 — 22:00</span>
+                    </div>
+                </div>
+                <form class="booking__form">
+                    <div class="form__group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="service">Услуга</label>
+                            <select id="service" required>
+                                <option value="" disabled selected>Выберите услугу</option>
+                                <option>Мужская стрижка</option>
+                                <option>Стрижка + борода</option>
+                                <option>Бритьё опасной бритвой</option>
+                                <option>Уход за бородой</option>
+                                <option>Комплекс «Джентльмен»</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label for="date">Дата</label>
+                            <input type="date" id="date" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn--full">Записаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <a href="#" class="logo">BLADE</a>
+                <div class="footer__links">
+                    <a href="#about">О нас</a>
+                    <a href="#services">Услуги</a>
+                    <a href="#prices">Цены</a>
+                    <a href="#masters">Мастера</a>
+                </div>
+                <div class="footer__social">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Telegram">TG</a>
+                    <a href="#" aria-label="WhatsApp">WA</a>
+                </div>
+            </div>
+            <p class="footer__copy">© 2026 BLADE Barbershop. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.nav');
+        burger.addEventListener('click', () => {
+            nav.classList.toggle('nav--open');
+            burger.classList.toggle('burger--open');
+        });
+
+        document.querySelectorAll('.nav__link').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('nav--open');
+                burger.classList.remove('burger--open');
+            });
+        });
+
+        document.querySelector('.booking__form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Мы свяжемся с вами для подтверждения записи.');
+        });
+    </script>
+</body>
+</html>
